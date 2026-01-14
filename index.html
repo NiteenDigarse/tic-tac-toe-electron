@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Tic Tac Toe - Electron App</title>
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <div class="app">
+    <h1>My Electron App</h1>
+    <p class="subtitle">Tic Tac Toe – Electron + JS</p>
+
+    <!-- STATUS -->
+    <p id="statusText" class="status">Player X Turn</p>
+
+    <!-- GAME CANVAS -->
+    <canvas id="gameCanvas" width="300" height="300"></canvas>
+
+    <!-- CONTROLS -->
+    <div class="controls">
+      <button id="restartBtn">Restart</button>
+      <button id="muteBtn">🔊 Sound On</button>
+    </div>
+  </div>
+
+  <!-- JS always at the END -->
+  <script src="./renderer.js"></script>
+</body>
+</html>

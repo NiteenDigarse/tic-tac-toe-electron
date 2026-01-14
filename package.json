@@ -1,0 +1,34 @@
+{
+  "name": "my-electron-app",
+  "version": "1.0.0",
+  "description": "Tic Tac Toe Desktop App built with Electron",
+  "main": "main.js",
+  "author": "Niteen Digarse",
+  "license": "ISC",
+  "type": "commonjs",
+
+  "scripts": {
+    "start": "electron .",
+    "build": "electron-builder"
+  },
+
+  "devDependencies": {
+    "electron": "^39.2.7",
+    "electron-builder": "^26.4.0"
+  },
+
+  "build": {
+    "appId": "com.Niteen Digarse.tictactoe",
+    "productName": "Tic Tac Toe",
+    "directories": {
+      "output": "dist"
+    },
+    "files": [
+      "**/*"
+    ],
+    "win": {
+      "target": "nsis",
+      "signAndEditExecutable": false
+    }
+  }
+}
